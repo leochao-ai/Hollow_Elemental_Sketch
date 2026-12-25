@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ElementData" format=3 uid="uid://bq3u5oce47qxe"]
+
+[ext_resource type="Script" uid="uid://j7nwtbnblpt7" path="res://resources/element_data.gd" id="1_light"]
+
+[resource]
+script = ExtResource("1_light")
+element_name = "光"
+type = 8
+glow_color = Color(2.6, 2.45, 1.35, 1)
+line_width = 18.0
+ink_cost_per_pixel = 0.035
+duration = 0.55
+base_damage = 95.0
+force_magnitude = 360.0
+radius_or_range = 40.0

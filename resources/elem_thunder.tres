@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ElementData" format=3 uid="uid://br0hdxv3doje4"]
+
+[ext_resource type="Script" uid="uid://j7nwtbnblpt7" path="res://resources/element_data.gd" id="1_xlfst"]
+
+[resource]
+script = ExtResource("1_xlfst")
+element_name = "雷"
+type = 4
+glow_color = Color(1.5, 2.1, 2.8, 1)
+line_width = 12.0
+ink_cost_per_pixel = 0.08
+duration = 1.2
+base_damage = 42.0
+force_magnitude = 0.0
+radius_or_range = 240.0

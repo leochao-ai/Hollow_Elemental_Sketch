@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ElementData" format=3 uid="uid://bq84xp43hs7kr"]
+
+[ext_resource type="Script" uid="uid://j7nwtbnblpt7" path="res://resources/element_data.gd" id="1_earth"]
+
+[resource]
+script = ExtResource("1_earth")
+element_name = "土"
+type = 2
+glow_color = Color(2.1, 1.35, 0.45, 1)
+line_width = 20.0
+ink_cost_per_pixel = 0.09
+duration = 5.0
+base_damage = 45.0
+force_magnitude = 420.0
+radius_or_range = 76.0
+metadata/_custom_type_script = "uid://j7nwtbnblpt7"

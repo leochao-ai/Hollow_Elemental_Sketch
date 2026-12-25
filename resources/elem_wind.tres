@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ElementData" format=3 uid="uid://mlsltcsgpsru"]
+
+[ext_resource type="Script" uid="uid://j7nwtbnblpt7" path="res://resources/element_data.gd" id="1_wind"]
+
+[resource]
+script = ExtResource("1_wind")
+element_name = "風"
+type = 5
+glow_color = Color(0.42, 2.2, 1.35, 1)
+line_width = 14.0
+ink_cost_per_pixel = 0.06
+duration = 2.6
+base_damage = 16.0
+force_magnitude = 1350.0
+radius_or_range = 64.0
+metadata/_custom_type_script = "uid://j7nwtbnblpt7"

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ElementData" format=3 uid="uid://cphvbdywx1v4b"]
+
+[ext_resource type="Script" uid="uid://j7nwtbnblpt7" path="res://resources/element_data.gd" id="1_dark"]
+
+[resource]
+script = ExtResource("1_dark")
+element_name = "暗"
+type = 7
+glow_color = Color(1.75, 0.45, 2.55, 1)
+line_width = 14.0
+ink_cost_per_pixel = 0.08
+duration = 3.6
+base_damage = 22.0
+force_magnitude = 1150.0
+radius_or_range = 280.0

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ElementData" format=3 uid="uid://ck65sdyn1ks2i"]
+
+[ext_resource type="Script" uid="uid://j7nwtbnblpt7" path="res://resources/element_data.gd" id="1_o2ppy"]
+
+[resource]
+script = ExtResource("1_o2ppy")
+element_name = "水"
+type = 1
+glow_color = Color(0.2, 1.35, 2.5, 1)
+line_width = 15.0
+ink_cost_per_pixel = 0.06
+duration = 3.5
+base_damage = 18.0
+force_magnitude = 520.0
+radius_or_range = 46.0
+metadata/_custom_type_script = "uid://j7nwtbnblpt7"

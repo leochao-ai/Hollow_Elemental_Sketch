@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ElementData" format=3 uid="uid://d2hnmn6ir6gym"]
+
+[ext_resource type="Script" uid="uid://j7nwtbnblpt7" path="res://resources/element_data.gd" id="1_mhwjc"]
+
+[resource]
+script = ExtResource("1_mhwjc")
+element_name = "火"
+type = 3
+glow_color = Color(2.5, 0.72, 0.18, 1)
+line_width = 16.0
+ink_cost_per_pixel = 0.07
+duration = 3.2
+base_damage = 85.0
+force_magnitude = 200.0
+radius_or_range = 42.0

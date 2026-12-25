@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ElementData" format=3 uid="uid://5fgqvbdckiso"]
+
+[ext_resource type="Script" uid="uid://j7nwtbnblpt7" path="res://resources/element_data.gd" id="1_och78"]
+
+[resource]
+script = ExtResource("1_och78")
+element_name = "毒"
+type = 6
+glow_color = Color(1.15, 2.45, 0.35, 1)
+line_width = 16.0
+ink_cost_per_pixel = 0.05
+duration = 5.0
+base_damage = 28.0
+force_magnitude = 0.0
+radius_or_range = 175.0

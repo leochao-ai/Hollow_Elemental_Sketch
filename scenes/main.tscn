@@ -1,0 +1,142 @@
+[gd_scene format=3 uid="uid://dge7q33x8x3s7"]
+
+[ext_resource type="Script" uid="uid://1og7ksstsh3j" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="PackedScene" uid="uid://c6q6f4nk13vmv" path="res://scenes/player.tscn" id="2_player"]
+[ext_resource type="PackedScene" uid="uid://c4x3nf4mlbvme" path="res://scenes/dummy_enemy.tscn" id="3_enemy"]
+[ext_resource type="Texture2D" path="res://assets/move_btn_normal.svg" id="4_move_normal"]
+[ext_resource type="Texture2D" path="res://assets/move_btn_pressed.svg" id="5_move_pressed"]
+
+[sub_resource type="Environment" id="Environment_1"]
+background_mode = 3
+glow_enabled = true
+glow_intensity = 1.2
+glow_strength = 1.1
+glow_bloom = 0.25
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_floor"]
+size = Vector2(1920, 80)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_plat"]
+size = Vector2(420, 36)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_movebtn"]
+radius = 120.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_elembtn"]
+radius = 80.0
+
+[node name="Main" type="Node2D" unique_id=1062982637]
+script = ExtResource("1_main")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=934411722]
+environment = SubResource("Environment_1")
+
+[node name="Background" type="ColorRect" parent="." unique_id=839493640]
+z_index = -10
+offset_right = 1920.0
+offset_bottom = 1080.0
+mouse_filter = 2
+color = Color(0.0509804, 0.0588235, 0.0784314, 1)
+
+[node name="LevelGeometry" type="Node2D" parent="." unique_id=1190472948]
+
+[node name="Floor" type="StaticBody2D" parent="LevelGeometry" unique_id=838415671]
+position = Vector2(960, 1040)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LevelGeometry/Floor" unique_id=1307589292]
+shape = SubResource("RectangleShape2D_floor")
+
+[node name="Visual" type="ColorRect" parent="LevelGeometry/Floor" unique_id=2017831416]
+offset_left = -960.0
+offset_top = -40.0
+offset_right = 960.0
+offset_bottom = 40.0
+color = Color(0.18, 0.2, 0.25, 1)
+
+[node name="Platform" type="StaticBody2D" parent="LevelGeometry" unique_id=944583226]
+position = Vector2(1250, 740)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LevelGeometry/Platform" unique_id=312665999]
+shape = SubResource("RectangleShape2D_plat")
+
+[node name="Visual" type="ColorRect" parent="LevelGeometry/Platform" unique_id=366798971]
+offset_left = -210.0
+offset_top = -18.0
+offset_right = 210.0
+offset_bottom = 18.0
+color = Color(0.18, 0.2, 0.25, 1)
+
+[node name="Player" parent="." unique_id=1067525952 instance=ExtResource("2_player")]
+position = Vector2(360, 860)
+
+[node name="DummyEnemy1" parent="." unique_id=691180781 instance=ExtResource("3_enemy")]
+position = Vector2(1150, 900)
+
+[node name="DummyEnemy2" parent="." unique_id=1234951095 instance=ExtResource("3_enemy")]
+position = Vector2(1320, 620)
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=322184223]
+
+[node name="TopLeft" type="VBoxContainer" parent="HUD" unique_id=460077311]
+offset_left = 40.0
+offset_top = 36.0
+offset_right = 460.0
+offset_bottom = 170.0
+theme_override_constants/separation = 10
+
+[node name="MagicInkBar" type="ProgressBar" parent="HUD/TopLeft" unique_id=1284765632]
+custom_minimum_size = Vector2(400, 28)
+layout_mode = 2
+value = 100.0
+show_percentage = false
+
+[node name="FlightInkBar" type="ProgressBar" parent="HUD/TopLeft" unique_id=1896770173]
+modulate = Color(0.3, 0.9, 1, 1)
+custom_minimum_size = Vector2(400, 18)
+layout_mode = 2
+value = 100.0
+show_percentage = false
+
+[node name="ElemLabel" type="Label" parent="HUD/TopLeft" unique_id=831822156]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "當前元素：土"
+
+[node name="BulletTimeBar" type="ProgressBar" parent="HUD" unique_id=888566141]
+visible = false
+modulate = Color(1, 0.85, 0.2, 1)
+offset_left = 660.0
+offset_top = 44.0
+offset_right = 1260.0
+offset_bottom = 72.0
+max_value = 5.0
+value = 5.0
+show_percentage = false
+
+[node name="MoveButton" type="TouchScreenButton" parent="HUD" unique_id=912535874]
+position = Vector2(60, 780)
+texture_normal = ExtResource("4_move_normal")
+texture_pressed = ExtResource("5_move_pressed")
+shape = SubResource("CircleShape2D_movebtn")
+
+[node name="Label" type="Label" parent="HUD/MoveButton" unique_id=2120578552]
+offset_top = 96.0
+offset_right = 240.0
+offset_bottom = 144.0
+theme_override_font_sizes/font_size = 30
+text = "移動模式"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnCycleElem" type="TouchScreenButton" parent="HUD" unique_id=1477682990]
+position = Vector2(1780, 920)
+shape = SubResource("CircleShape2D_elembtn")
+
+[node name="Label" type="Label" parent="HUD/BtnCycleElem" unique_id=850454142]
+offset_left = -65.0
+offset_top = -22.0
+offset_right = 65.0
+offset_bottom = 22.0
+theme_override_font_sizes/font_size = 28
+text = "切元素"
+horizontal_alignment = 1

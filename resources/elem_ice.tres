@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ElementData" format=3 uid="uid://5hphivxw4l33"]
+
+[ext_resource type="Script" uid="uid://j7nwtbnblpt7" path="res://resources/element_data.gd" id="1_u6vrp"]
+
+[resource]
+script = ExtResource("1_u6vrp")
+element_name = "冰"
+type = 0
+glow_color = Color(0.55, 2.0, 2.5, 1)
+line_width = 16.0
+ink_cost_per_pixel = 0.08
+duration = 4.5
+base_damage = 24.0
+force_magnitude = 120.0
+radius_or_range = 36.0
+metadata/_custom_type_script = "uid://j7nwtbnblpt7"
